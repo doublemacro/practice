@@ -1,0 +1,103 @@
+
+Creaza o clasa Animal, care are un atribut "weight", care este integer, initializat in constructor cu valoarea 1.
+Creaza o clasa Dog care mosteneste din Animal, si mai primeste un atribut "name", si un atribut "affection", affection poate lua valoarea de la 1 la 10.
+Creaza si o clasa Cat, care mosteneste din Animal, cu aceleasi atribute.
+
+Pentru mostenire, puteti in constructor sa scrieti:
+class Child(Parent):
+    def __init__(self, value, extra):
+        super().__init__(value)  # call Parent constructor
+        self.extra = extra
+
+Creaza doua liste, in care cream 5 Dogs, si in a doua lista 5 Cats.
+Da valori diferite pentru name, weight, si affection la fiecare Dog si Cat.
+
+Creaza o functie gather_animals(dogs, cats) care primeste cele doua liste, si returneaza o lista care arata in acest fel: [Dog, Cat, Dog, Cat, Dog, ....], deci primul obiect o sa fie Dog, al doilea Cat, si asa mai departe pana ai adaugat toate animalele in acea lista.
+
+Creaza o functie sort_animals(animals), care primeste o lista de animale mix, si le sorteaza dupa affection, de la mic la mare.
+Functia sort_animals() va primi lista de animale creata de gather_animals().
+
+Creaza o functie filter_by_weight(animals, weight_limit), care primeste ca argument o lista de animale, si returneaza o lista cu toate animalele care au greutatea >= de weight_limit.
+Fa in asa fel incat aceasta functie sa primeasca toate animalele folosind sort_animals().
+
+Foloseste toate functiile de mai sus.
+
+END TASK.
+
+
+
+
+
+
+
+
+Exemple Examen.
+
+def return_strange(a, b):
+    # if b >= 0 and b < len(a):
+    return a[b]
+
+print(return_strange("Hello", 1))
+
+# 1. Printeaza l
+# 2. Printeaza H
+# 3. Da eroare
+# 4. Nu printeaza nimic
+
+
+def foo_strange(a):
+    a += a
+    return a
+
+print(foo_strange([1, 2, 3]))
+
+# 1. [1, 1, 2, 2, 3, 3]
+# 2. [1, 2, 3, [1, 2, 3]]
+# 3. [1, 2, 3, 1, 2, 3]
+# 4. [1, 2, 3, 3, 2, 1]
+# 5. [1, 2, 3]
+
+print(foo_strange("Hello"))
+
+# 1. "HHeelloo"
+# 2. "Hello"
+# 3. "HelloHello"
+# 4. "Hello Hello"
+# 5. Arunca Exceptie
+
+
+for i in range(3):
+    for j in [1, 2, 3]:
+        print("{}-{}".format(i, j))
+
+
+# 1. 0-1 1-2 2-3
+# 2. 1-1 1-2 1-3
+# 3. 0-1 0-2 0-3 1-1 1-2 1-3 2-1 2-2 2-3
+# 4. 0-1 1-1 2-1 0-2 1-2 2-2 0-3 1-3 2-3
+
+
+# def f4(a, b):
+#     return a + b
+#
+# print(f4(range(2), range(4)))
+
+# mutable immutable
+
+def f5(x, result=[]):
+    result.append(x)
+    return result
+
+print(f5(0))
+print(f5(1))
+print(f5(3))
+
+# 1. Arunca Exceptie
+# 2. [0] [0, 1] [0, 1, 3]
+# 3. [0] [1] [3]
+# 4. [] [] []
+# 5. [0, 1, 3] [0, 1, 3] [0, 1, 3]
+
+
+
+
